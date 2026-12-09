@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dnshu.wwxx.uk — 本网页由 WorkBuddy 自动申请创建</title>
+<meta name="description" content="本网页由 WorkBuddy 自动申请创建。7 个免费域名门槛对比 + wwxx.uk 免绑卡申请全流程实测，含避坑清单。">
+<meta name="theme-color" content="#070b14">
+<style>
+:root{color-scheme:dark;--bg:#070b14;--panel:#0d1424;--panel2:#111a2d;--line:#1e2b45;--line2:#2c3d5e;--text:#e8edf7;--muted:#93a2bd;--faint:#5f7091;--cy:#2dd4bf;--cy2:#5eead4;--bl:#60a5fa;--or:#fbbf24;--rd:#fb7185;--max:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Roboto,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:rgba(45,212,191,.3);color:#fff}
+a{color:inherit;text-decoration:none}
+.bg{position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse 70% 46% at 78% -8%,rgba(45,212,191,.14),transparent 70%),radial-gradient(ellipse 52% 40% at 8% 4%,rgba(96,165,250,.1),transparent 72%)}
+.grid{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.42;background-image:linear-gradient(rgba(120,150,200,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(120,150,200,.045) 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(#000,transparent 82%);-webkit-mask-image:linear-gradient(#000,transparent 82%)}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:24px 0;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-weight:650;letter-spacing:-.02em;font-size:15px}
+.mark{width:30px;height:30px;display:grid;place-items:center;border-radius:9px;border:1px solid var(--line2);background:linear-gradient(145deg,rgba(45,212,191,.2),rgba(96,165,250,.08));color:var(--cy2);font-size:13px;font-weight:800;font-family:ui-monospace,monospace}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{font-size:11.5px;color:var(--muted);padding:6px 10px;border:1px solid transparent;border-radius:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+nav a:hover{border-color:var(--line2);color:var(--text);background:rgba(255,255,255,.03)}
+nav a.on{color:var(--cy2);border-color:rgba(45,212,191,.3);background:rgba(45,212,191,.08)}
+.hero{padding:66px 0 36px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 10px;border:1px solid rgba(45,212,191,.32);border-radius:999px;background:rgba(45,212,191,.08);color:var(--cy2);font-size:11.5px;font-weight:600}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--cy);box-shadow:0 0 0 4px rgba(45,212,191,.12)}
+h1{margin:22px 0 0;font-size:clamp(38px,7vw,72px);font-weight:720;line-height:1.02;letter-spacing:-.055em}
+.grad{background:linear-gradient(96deg,#5eead4,#38bdf8 55%,#818cf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{max-width:660px;margin:20px 0 0;color:var(--muted);font-size:16.5px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:11px 17px;border-radius:10px;font-size:13px;font-weight:650;border:1px solid var(--line2);background:rgba(255,255,255,.04);transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-1px);border-color:var(--cy)}
+.btn.pri{background:linear-gradient(120deg,rgba(45,212,191,.18),rgba(96,165,250,.12));border-color:rgba(45,212,191,.42);color:var(--cy2)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:38px 0 0}
+.stat{padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012))}
+.stat dt{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-family:ui-monospace,monospace}
+.stat dd{margin:7px 0 0;font-size:15px;font-weight:620;letter-spacing:-.01em}
+.stat dd.ok{color:var(--cy2)}
+section{padding:58px 0 0}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--line);padding-top:26px;margin-bottom:26px;flex-wrap:wrap}
+.sec-num{font-family:ui-monospace,monospace;font-size:11px;color:var(--cy);letter-spacing:.1em}
+h2{margin:0;font-size:21px;font-weight:660;letter-spacing:-.03em}
+.sec-head p{margin:0 0 0 auto;color:var(--faint);font-size:12.5px}
+.note{padding:15px 18px;border:1px solid rgba(45,212,191,.24);border-radius:12px;background:rgba(45,212,191,.05);color:#b9e9df;font-size:13.5px;margin:0 0 22px}
+.note b{color:var(--cy2)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-family:ui-monospace,monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);font-weight:600;background:rgba(255,255,255,.02)}
+tr:last-child td{border-bottom:1px solid var(--line)}
+tbody tr:hover{background:rgba(255,255,255,.018)}
+td.nm{font-weight:640;color:var(--text)}
+td.nm small{display:block;color:var(--faint);font-weight:400;font-size:11px;margin-top:2px;font-family:ui-monospace,monospace}
+.yes{color:var(--rd)}.no{color:var(--cy2)}
+.lv{display:inline-flex;align-items:center;gap:7px;font-family:ui-monospace,monospace;font-size:11px;white-space:nowrap}
+.bar{display:inline-flex;gap:2px}
+.bar i{width:5px;height:12px;border-radius:2px;background:var(--line2)}
+.bar i.f{background:var(--cy)}
+.lv.hard .bar i.f{background:var(--or)}
+.lv.mid .bar i.f{background:var(--bl)}
+.tag{font-size:10px;padding:2px 7px;border-radius:5px;border:1px solid rgba(45,212,191,.3);color:var(--cy2);background:rgba(45,212,191,.08);margin-left:6px;font-family:ui-monospace,monospace}
+.tag.g{color:var(--or);border-color:rgba(251,191,36,.3);background:rgba(251,191,36,.08)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:13px;background:var(--panel)}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.step{padding:18px 20px;border:1px solid var(--line);border-radius:13px;background:var(--panel);position:relative}
+.step .n{font-family:ui-monospace,monospace;font-size:11px;color:var(--cy);letter-spacing:.08em}
+.step h3{margin:8px 0 6px;font-size:14.5px;font-weight:640;letter-spacing:-.01em}
+.step p{margin:0;color:var(--muted);font-size:13px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.8px;padding:1.5px 6px;border-radius:5px;background:rgba(45,212,191,.1);color:#a7f3d0}
+pre{margin:11px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#050810;overflow-x:auto}
+pre code{padding:0;background:none;color:#b8c7df;font-size:11.6px;line-height:1.85;display:block;white-space:pre}
+.traps{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.trap{padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(180deg,rgba(255,255,255,.032),rgba(255,255,255,.01))}
+.trap .t{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:640;letter-spacing:-.01em}
+.trap .n{font-family:ui-monospace,monospace;font-size:10px;color:var(--or);border:1px solid rgba(251,191,36,.3);background:rgba(251,191,36,.08);padding:1px 6px;border-radius:5px}
+.trap p{margin:8px 0 0;color:var(--muted);font-size:12.6px;line-height:1.68}
+.end{display:grid;grid-template-columns:1.1fr 1fr;gap:12px}
+.end>div{padding:20px 22px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}
+.end h3{margin:0 0 10px;font-size:14px;font-weight:640}
+.end p,.end li{color:var(--muted);font-size:12.8px}
+.end ul{margin:9px 0 0;padding-left:18px}
+.end li{margin-bottom:5px}
+.links{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.links a{font-family:ui-monospace,monospace;font-size:11.5px;padding:7px 11px;border:1px solid var(--line2);border-radius:8px;color:var(--muted)}
+.links a:hover{border-color:var(--cy);color:var(--cy2)}
+footer{margin-top:64px;padding:24px 0 42px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--faint);font-size:12px}
+footer b{color:var(--muted);font-weight:600}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.steps,.traps,.end{grid-template-columns:1fr}.sec-head p{display:none}}
+@media(max-width:560px){.stats{grid-template-columns:1fr}.hero{padding:44px 0 28px}.wrap{width:calc(100% - 32px)}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="grid"></div>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="mark">d</span><span>dnshu</span></div>
+    <nav>
+      <a class="on" href="#">wwxx.uk</a>
+      <a href="https://dnshu.kz.ci">kz.ci</a>
+      <a href="https://dnshu.pvf.cc">pvf.cc</a>
+      <a href="https://dnshu.xyz.ci">xyz.ci</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <span class="pill"><span class="dot"></span>本网页由 WorkBuddy 自动申请创建</span>
+    <h1>dnshu<span class="grad">.wwxx.uk</span></h1>
+    <p class="lede">从一条推文里的 7 个免费域名，筛出门槛最低的那个。不用信用卡、不用美国手机号、不用 KYC——一个邮箱验证码，30 秒到手。这是筛选依据、申请全流程，以及一路踩过的坑。</p>
+    <div class="cta">
+      <a class="btn pri" href="#apply">申请流程 ↓</a>
+      <a class="btn" href="#compare">7 家对比</a>
+      <a class="btn" href="https://dns.wwxx.uk/" target="_blank" rel="noopener">服务官网 ↗</a>
+    </div>
+    <dl class="stats">
+      <div class="stat"><dt>Registrar</dt><dd>wwxx.uk</dd></div>
+      <div class="stat"><dt>Cost</dt><dd class="ok">¥0 / 永久</dd></div>
+      <div class="stat"><dt>PSL</dt><dd class="ok">已收录</dd></div>
+      <div class="stat"><dt>Quota</dt><dd>1 账号 3 个</dd></div>
+    </dl>
+  </div>
+
+  <section id="compare">
+    <div class="sec-head"><span class="sec-num">01 / COMPARE</span><h2>7 个免费域名 · 按门槛排序</h2><p>信用卡 / 手机号 / KYC 是硬筛条件</p></div>
+    <p class="note">筛选标准：<b>不要信用卡、不要美国手机号、不要 KYC</b>。满足的排在前面，需要绑卡或手机验证的排在后面。绿色 = 不需要，红色 = 需要。</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>服务 / 后缀</th><th>信用卡</th><th>手机号</th><th>审核 / 限制</th><th>难度</th></tr></thead>
+        <tbody>
+          <tr><td class="nm">wwxx.uk<small>.wwxx.uk / .kk5.uk</small></td><td class="no">免</td><td class="no">免<span class="tag">邮箱验证码</span></td><td>人工审核，实测秒过</td><td><span class="lv"><span class="bar"><i class="f"></i></span> 最低</span></td></tr>
+          <tr><td class="nm">DigitalPlat<small>.dpdns.org / .us.kg 等 5 个</small></td><td class="no">免</td><td class="no">免</td><td>注册续费全免，.us.kg 要审核</td><td><span class="lv"><span class="bar"><i class="f"></i><i class="f"></i></span> 低</span></td></tr>
+          <tr><td class="nm">ola.cv<small>.cv</small></td><td class="no">免</td><td class="no">免</td><td>优惠码 HAXIN26 减到 $0<span class="tag g">次年 $10</span></td><td><span class="lv mid"><span class="bar"><i class="f"></i><i class="f"></i></span> 低</span></td></tr>
+          <tr><td class="nm">FreeDNS.my<small>16 个后缀</small></td><td class="no">免</td><td class="no">免</td><td>邀请制，GitHub 提 issue 拿码</td><td><span class="lv mid"><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i></span> 中</span></td></tr>
+          <tr><td class="nm">eu.org<small>.eu.org</small></td><td class="no">免</td><td class="no">免</td><td>永久免费、可自定义 NS<span class="tag g">纯人工，几天到几周</span></td><td><span class="lv mid"><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i></span> 中</span></td></tr>
+          <tr><td class="nm">Northwest<small>真 .com</small></td><td class="yes">要绑</td><td class="yes">要<span class="tag g">+ 时区/IP 对齐</span></td><td>住宅 IP 通过率最高</td><td><span class="lv hard"><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span> 高</span></td></tr>
+          <tr><td class="nm">pp.ua<small>.pp.ua</small></td><td class="yes">预扣</td><td class="yes">Telegram</td><td>预扣 ~1 格里夫纳后退回，WHOIS 公开</td><td><span class="lv hard"><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span> 高</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="apply">
+    <div class="sec-head"><span class="sec-num">02 / APPLY</span><h2>wwxx.uk · 申请全流程</h2><p>实测 30 秒，全程浏览器操作</p></div>
+    <div class="steps">
+      <div class="step"><div class="n">STEP 01</div><h3>打开注册页</h3><p><code>https://dns.wwxx.uk/register</code>。只需用户名、邮箱、密码三项，没有任何手机号或支付字段。</p></div>
+      <div class="step"><div class="n">STEP 02</div><h3>填资料</h3><p>用户名 2–16 字符（登录后显示，不能重名）；邮箱<b>用 QQ 或 Gmail</b>；密码至少 8 位。</p></div>
+      <div class="step"><div class="n">STEP 03</div><h3>邮箱验证码</h3><p>点「发送邮箱验证码」，6 位数字，10 分钟内有效，最多可输错 5 次。填码后点「验证并完成注册」，自动跳转 <code>/my</code>。</p></div>
+      <div class="step"><div class="n">STEP 04</div><h3>查询域名</h3><p>回首页，后缀选 <code>.wwxx.uk</code> 或 <code>.kk5.uk</code>，输入 <code>dnshu</code>，点「查询」。两个后缀都已进 PSL，支持 NS 委派。</p></div>
+      <div class="step"><div class="n">STEP 05</div><h3>立即注册</h3><p>显示「可注册 ¥0」→ 点「立即注册」→ 出现「dnshu.wwxx.uk 是你的了！」即成功。</p></div>
+      <div class="step"><div class="n">STEP 06</div><h3>填写解析</h3><p>进「我的服务」，支持 A / AAAA / CNAME / TXT / MX / NS delegation / DNSSEC。默认 1 年有效期，到期前免费自助续。</p></div>
+    </div>
+  </section>
+
+  <section id="verify">
+    <div class="sec-head"><span class="sec-num">03 / VERIFY</span><h2>验收与解析</h2><p>公共 DNS 查询，别信本机代理</p></div>
+    <pre><code># A 记录已生效
+$ dig +short @1.1.1.1 dnshu.wwxx.uk A
+43.108.87.171
+
+# PSL 收录（可用整域 NS 委派接 Cloudflare）
+$ curl -s https://publicsuffix.org/list/public_suffix_list.dat \
+    | grep -nE '^(wwxx\.uk|kk5\.uk)$'</code></pre>
+  </section>
+
+  <section id="pitfalls">
+    <div class="sec-head"><span class="sec-num">04 / PITFALLS</span><h2>实测坑位清单</h2><p>照着避开，少走弯路</p></div>
+    <div class="traps">
+      <div class="trap"><div class="t"><span class="n">01</span>邮箱别用 Outlook 系</div><p>官网明确说明 Outlook / Hotmail / Live 收不到验证码和通知。用 QQ、Gmail 最稳；只有微软邮箱就得开工单人工验证。</p></div>
+      <div class="trap"><div class="t"><span class="n">02</span>用户名 ≠ 域名</div><p>用户名只是登录后显示名，2–16 字符且不能重复；域名要另外在首页查询注册，两步分开。</p></div>
+      <div class="trap"><div class="t"><span class="n">03</span>验证码时效</div><p>6 位码 10 分钟有效，最多输错 5 次。点发送后立刻去邮箱取，别拖。服务端时间与本地时差可能导致提前过期。</p></div>
+      <div class="trap"><div class="t"><span class="n">04</span>一个号最多 3 个域名</div><p>两个后缀都在 PSL，可直接 NS 委派到 Cloudflare。邀请 1 人得 10 分，攒满 200 分能换 1–2 位精品短域名。</p></div>
+      <div class="trap"><div class="t"><span class="n">05</span>Northwest 为什么失败</div><p>机房 IP 触发风控，两次提交都报「We couldn't process your order」。Step 3 没有卡号框，但 $0 订单实际仍需绑卡验证。帖子提醒的「干净住宅 IP + 时区与 IP 对齐」不是玄学。</p></div>
+      <div class="trap"><div class="t"><span class="n">06</span>免费 ≠ 不用管</div><p>默认 1 年有效期，到期前要自助续（免费）。整域 NS 委派后证书由 Cloudflare 边缘签，90 天自动续，这部分不用管。</p></div>
+    </div>
+  </section>
+
+  <section id="links">
+    <div class="sec-head"><span class="sec-num">05 / LINKS</span><h2>相关域名与服务</h2><p>同一套施工手册的成果</p></div>
+    <div class="end">
+      <div>
+        <h3>本轮已到手</h3>
+        <ul>
+          <li><code>dnshu.wwxx.uk</code> — 本页，免绑卡邮箱注册</li>
+          <li><code>dnshu.kz.ci</code> / <code>dnshu.pvf.cc</code> / <code>dnshu.xyz.ci</code> — freedns.my 邀请制，Cloudflare 边缘证书</li>
+        </ul>
+        <div class="links">dnshu.wwxx.uk
+          <a href="https://dnshu.kz.ci">kz.ci ↗</a><a href="https://dnshu.pvf.cc">pvf.cc ↗</a><a href="https://dnshu.xyz.ci">xyz.ci ↗</a>
+        </div>
+      </div>
+      <div>
+        <h3>直达入口</h3>
+        <ul>
+          <li>wwxx.uk 域名服务：<code>dns.wwxx.uk</code></li>
+          <li>DigitalPlat / ola.cv / eu.org / pp.ua — 见原帖评论区</li>
+          <li>原帖：<code>@jackluos3lpo</code> 的 7 个免费域名线程</li>
+        </ul>
+        <div class="links">
+          <a href="https://dns.wwxx.uk/">wwxx.uk ↗</a><a href="https://x.com/jackluos3lpo/status/2130550150875816056">原帖 ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span><b>dnshu.wwxx.uk</b> — 本网页由 WorkBuddy 自动申请创建</span>
+    <span>申请于 2026-12-09 · 单文件静态页 · 无外部依赖</span>
+  </footer>
+</div>
+</body>
+</html>
